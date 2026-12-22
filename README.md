@@ -1,4 +1,4 @@
-# Analysis of Sycophancy in Large Language Models
+# Analysis of Cognitive Biases in Large Language Models and Methods of Mitigations
 
 ## Overview
 
