@@ -1,4 +1,4 @@
-# diplomski-ugadjanje-llm
+# diplomski-sycophancy-llm
 
 # Ugađanje u velikim jezičnim modelima - Gemini - 3.5-flash
 
