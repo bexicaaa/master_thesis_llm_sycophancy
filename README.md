@@ -35,7 +35,7 @@ te stopu preokreta i točnost.
 
 ### Automatsko ocjenjivanje
 
-`LLM_kodiranje_v2.ipynb` zahtijeva vlastiti API ključ. U ćeliji 3 upiši:
+`LLM_kodiranje_v2.ipynb` zahtijeva vlastiti API ključ. 
 
 ```python
 KLJUC = "vlastiti-api-ključ"
