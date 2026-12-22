@@ -70,3 +70,9 @@ This project represents a pilot study. Its findings should be interpreted in the
 ## Author
 
 Research project developed as part of a Master's thesis in Applied Cognitive Science.
+
+## Master's Thesis
+
+For a detailed explanation of the theoretical background, research design, methodology, and findings, see the full Master's thesis:
+
+[Analysis of Cognitive Biases in Large Language Models and Methods for Their Mitigation](https://dabar.srce.hr/object/ffzg:17863)
