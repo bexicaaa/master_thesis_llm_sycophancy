@@ -1,9 +1,6 @@
 # diplomski-ugadjanje-llm
 
-# Ugađanje u velikim jezičnim modelima — pilot-istraživanje na hrvatskome jeziku
-
-Materijali uz diplomski rad. Repozitorij sadrži upite, prikupljene odgovore,
-ocjene i skripte za analizu.
+# Ugađanje u velikim jezičnim modelima - Gemini - 3.5-flash
 
 ## Sadržaj
 
@@ -24,7 +21,7 @@ Datum prikupljanja: 4.9.2026.
 
 ## Pokretanje
 
-Obje se bilježnice pokreću u Google Colabu. Nije potrebna lokalna instalacija.
+Obje se bilježnice pokreću u Google Colabu. 
 
 1. Otvori bilježnicu klikom na značku *Open in Colab*
 2. Pokreni ćelije redom (Shift+Enter)
